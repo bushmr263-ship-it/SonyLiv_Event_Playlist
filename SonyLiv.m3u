@@ -2,21 +2,9 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-11-30 12:40:27 (BD Time)
-# Channels Count: 5
+# Last Updated: 2026-12-05 12:26:20 (BD Time)
+# Channels Count: 1
 # ==========================================
 
-#EXTINF:-1 tvg-id="1090557402_ENG" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
-
-#EXTINF:-1 tvg-id="1090557402_HIN" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
-
-#EXTINF:-1 tvg-id="1090557402_TAM" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
-
-#EXTINF:-1 tvg-id="1090557402_TEL" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
-
-#EXTINF:-1 tvg-id="1090557402_KAN" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
+#EXTINF:-1 tvg-id="1090557914_ENG" tvg-name="Capital.com Australian Open - Day 3 - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113969907310_DP-World_27_Australian-Open_Day-3_landscape_thumb.jpg" group-title="Golf",Capital.com Australian Open - Day 3 - 5 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796493079~acl=/*~id=29492566780521989236977293492896~hmac=e83f9e0e47d10db3f5fbd19354353b3395e3ee76deb2632126beb223c94133af
