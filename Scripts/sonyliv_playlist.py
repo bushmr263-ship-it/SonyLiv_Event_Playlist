@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta, timezone
 import json
 import os
+import time
 import requests
 
 M3U_SOURCE_URL = "https://raw.githubusercontent.com/sm-monirulislam/SonyLiv_Event_Playlist/refs/heads/main/sonyLiv.m3u"
@@ -12,17 +13,19 @@ JSON_OUTPUT_FILE = "SonyLiv_data.json"
 OWNER_NAME = "Shawon"
 TELEGRAM_LINK = "https://t.me/+VqDOF_-beaQyMWY1"
 
-# শুধু LIVE ম্যাচ রাখতে True করুন; সব ম্যাচ রাখতে False রাখুন
+# সব ম্যাচ (LIVE + Upcoming/Active) আনতে False রাখুন; শুধু LIVE চাইলে True করুন
 ONLY_LIVE = False
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
-    "Cache-Control": "no-cache",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Pragma": "no-cache",
 }
 
 
 def fetch_json_data():
-    resp = requests.get(JSON_SOURCE_URL, headers=HEADERS, timeout=25)
+    bust_url = f"{JSON_SOURCE_URL}?t={int(time.time())}"
+    resp = requests.get(bust_url, headers=HEADERS, timeout=25)
     resp.raise_for_status()
     return resp.json()
 
@@ -71,7 +74,8 @@ def build_m3u_from_matches(matches, bd_time):
 
 
 def build_m3u_fallback(bd_time):
-    resp = requests.get(M3U_SOURCE_URL, headers=HEADERS, timeout=25)
+    bust_url = f"{M3U_SOURCE_URL}?t={int(time.time())}"
+    resp = requests.get(bust_url, headers=HEADERS, timeout=25)
     resp.raise_for_status()
     lines = resp.text.splitlines()
 
@@ -123,6 +127,20 @@ def run_sync():
     else:
         active_matches = raw_matches
 
+    # আগের ম্যাচগুলোর সাথে তুলনা করা (যাতে আসল পরিবর্তন না হলে অযথা কমিট না হয়)
+    old_matches = None
+    if os.path.exists(JSON_OUTPUT_FILE):
+        try:
+            with open(JSON_OUTPUT_FILE, "r", encoding="utf-8") as f:
+                old_data = json.load(f)
+                old_matches = old_data.get("matches")
+        except Exception:
+            old_matches = None
+
+    if old_matches == active_matches and os.path.exists(M3U_OUTPUT_FILE):
+        print(f"No new match updates at {bd_time}; skipping file rewrite.")
+        return
+
     if isinstance(data, dict):
         data["owner"] = OWNER_NAME
         data["telegram"] = TELEGRAM_LINK
@@ -148,7 +166,7 @@ def run_sync():
     with open(M3U_OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(m3u_content)
 
-    print(f"Updated {M3U_OUTPUT_FILE} ({count} active streams) and {JSON_OUTPUT_FILE} at {bd_time}")
+    print(f"Updated {M3U_OUTPUT_FILE} ({count} streams) and {JSON_OUTPUT_FILE} at {bd_time}")
 
 
 if __name__ == "__main__":
