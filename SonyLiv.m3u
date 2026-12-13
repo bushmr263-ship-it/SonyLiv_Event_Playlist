@@ -2,9 +2,12 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-12 19:55:19 (BD Time)
-# Channels Count: 1
+# Last Updated: 2026-12-13 15:40:05 (BD Time)
+# Channels Count: 2
 # ==========================================
 
-#EXTINF:-1 tvg-id="1090559051_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2
+#EXTINF:-1 tvg-id="1090559214_ENG" tvg-name="India vs Pakistan - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="Cricket",India vs Pakistan - 13 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
+
+#EXTINF:-1 tvg-id="1090559204_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
