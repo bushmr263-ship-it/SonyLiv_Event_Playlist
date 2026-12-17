@@ -2,9 +2,15 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-16 12:45:58 (BD Time)
-# Channels Count: 1
+# Last Updated: 2026-12-17 17:51:58 (BD Time)
+# Channels Count: 3
 # ==========================================
 
-#EXTINF:-1 tvg-id="1090559490_ENG" tvg-name="Bangladesh vs UAE - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Cricket",Bangladesh vs UAE - 16 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443803~acl=/*~id=56074141820480064525980955707528~hmac=6be842941041d6bfb90fe2e04247daaeba5032ceff2bd1afb5e123df5d816847
+#EXTINF:-1 tvg-id="1090559617_ENG" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+
+#EXTINF:-1 tvg-id="1090559617_HIN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+
+#EXTINF:-1 tvg-id="1090559617_BEN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
